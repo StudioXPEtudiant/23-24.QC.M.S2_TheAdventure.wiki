@@ -2,11 +2,12 @@
 
 <html>
 <body>
-<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-b318df11-7fff-b2c6-1f15-ee0a7548426b"><p dir="ltr" style="line-height:1.38;text-align: center;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:20pt;font-family:'Amatic SC',cursive;color:#ff9900;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">One Pager&nbsp;</span></p><br /><br /><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:11pt;font-family:Comfortaa,cursive;color:#ff9900;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Cadrage :&nbsp;</span></p><div dir="ltr" style="margin-left:0pt;" align="left">
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-2e5c10e4-7fff-7d36-c5e0-8592bb44fe86"><p dir="ltr" style="line-height:1.38;text-align: center;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:20pt;font-family:'Amatic SC',cursive;color:#ff9900;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">One Pager&nbsp;</span></p><br /><br /><br /><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:11pt;font-family:Comfortaa,cursive;color:#ff9900;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Cadrage :&nbsp;</span></p><div dir="ltr" style="margin-left:0pt;" align="left">
+
 Nom du jeu | Chocolay
 -- | --
-Genre | RPG/Adventure
-Plateforme | PC
+Genre | RPG,Adventure
+Plateforme | Pc
 Nombre de joueurs | 1
 Réseau | Nope
 Contrôles | Clavier + Souris
