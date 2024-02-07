@@ -1,9 +1,7 @@
-Une framboise
+Nom:
 
-Grand 
+Characteristique: Une framboise, Grand, Tres agile, Bon en combat, Vite, Vulnerable aux feux
 
-Tres agile
+Defauts: Pas tres intelligent, 
 
-Bon en combat
-
-Vite
+But: Sauver la fraise
