@@ -1,1 +1,1 @@
-r
+La fraise: calme, gentille, intellligent, crois a tout
