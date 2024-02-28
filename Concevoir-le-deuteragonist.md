@@ -1,1 +1,6 @@
-La fraise: calme, gentille, intellligent, crois a tout
+Nom:
+
+Characteristique:calme, gentille, intellligent
+
+defaut: crois a tout
+
